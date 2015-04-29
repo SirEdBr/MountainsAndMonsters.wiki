@@ -1,5 +1,5 @@
-Welcome to the MountainsAndMonsters wiki!
+Welcome to the Mountains and Monsters wiki!
 
-MountainsAndMonsters is a text-based RPG. Hours of fun guaranteed!
+Mountains and Monsters is a text-based RPG. Hours of fun guaranteed!
 
-MountainsAndMonsters is the thrilling sequel to Caves and Critters.
+This game is the thrilling sequel to the classic RPG Caves and Critters
